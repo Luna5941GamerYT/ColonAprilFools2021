@@ -23,7 +23,7 @@ bool CreditsLayer::init() {
 #ifndef GEODE_IS_DESKTOP
     addBackButton(
         this,
-        [this](cocos2d::CCMenuItem*) {
+        [this](Button*) {
             keyBackClicked();
         },
         BackButtonStyle::Pink
