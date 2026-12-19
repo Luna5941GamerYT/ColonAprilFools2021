@@ -1,11 +1,14 @@
-# v1.2.1
+# v1.2.2-fork.1
+- Forked from `OmgRod/ColonAprilFools2021` for Geode 6.1.0 / Geometry Dash 2.2091 work-in-progress updates
+- Updated `mod.json` metadata
+- Enabled GitHub Actions workflow checks
 
+# v1.2.1
 - Fixed the unintentional game crash
 - Updated some mod metadata
 - Gave Colon more credit :)
 
 # v1.2.0
-
 - Finished the mod description
 - Reworked some backend stuff
 - Ensured dialog doesn't repeat after having played it the first time
@@ -13,7 +16,6 @@
 - Some small bugfixes
 
 # v1.1.0
-
 - Removed all settings
 - Added a "Reset All Save Data" button in settings
 - Added a setting to allow you to see easter eggs in the basement BEFORE freeing the demon guardian
@@ -21,23 +23,18 @@
 - Added coin sfx finally
 
 # v1.0.4
-
 - Faded in the menu music instead
 - Ensure the label doesn't get deleted
 
 # v1.0.3
-
 - Removed "all the really shitty weird ass tradmodding stuff"
 
 # v1.0.2
-
 - Sent the demon eyes to the void (because they wouldn't listen - although of course they cant)
 - Gave more credit!
 
 # v1.0.1
-
 - Forgot to change the mod logo...
 
 # v1.0.0
-
 - Initial Release
