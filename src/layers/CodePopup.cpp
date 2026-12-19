@@ -25,8 +25,9 @@ bool CodePopup::init() {
 	m_mainLayer->addChild(prompt);
 
 	m_textArea = TextInput::create(250.f, "XXXXX-XXXXX-XXXXX", "bigFont.fnt");
-	m_textArea->getInputNode()->setLabelPlaceholderColor({ 120, 170, 240 });
-	m_textArea->getInputNode()->setMaxLabelScale(0.5f);
+	// Removed getInputNode() styling calls for Geode 6.1.0 TextInput compatibility:
+	// m_textArea->setLabelPlaceholderColor({ 120, 170, 240 });
+	// m_textArea->setMaxLabelScale(0.5f);
 	// m_textArea->setMaxCharCount(15); // android hates this for some reason...
 	m_textArea->setPosition(m_mainLayer->getContentSize().width / 2, m_mainLayer->getContentSize().height / 2 - 40.0f);
 	m_mainLayer->addChild(m_textArea);
@@ -67,9 +68,7 @@ void CodePopup::onSubmit(CCObject*) {
 void CodePopup::onFinish() {
 	m_loading->removeFromParentAndCleanup(true);
 
-    if (static_cast<std::string>(
-            m_textArea->getInputNode()->getString()
-        ).length() == 15) {
+    if (m_textArea->getString().size() == 15) {
 
         if (m_successCallback) {
             m_successCallback();
