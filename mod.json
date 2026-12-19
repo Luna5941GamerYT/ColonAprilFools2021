@@ -1,23 +1,33 @@
 {
   "geode": "6.1.0",
   "gd": {
-    "win": "<=2.2081",
-    "android": "<=2.2081",
-    "mac": "<=2.2081",
-    "ios": "<=2.2081"
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
   },
   "id": "omgrod.thatdarncoin",
   "name": "170th Secret Coin",
-  "version": "v1.2.2",
-  "developers": ["OmgRod", "Colon"],
+  "version": "v1.2.2-fork.1",
+  "developers": [
+    "OmgRod",
+    "Colon"
+  ],
   "description": "A port of Colon's 2021 April Fools mod.",
   "dependencies": {
     "geode.node-ids": ">=1.18.0"
   },
   "resources": {
-    "sprites": ["res/spr/*.png"]
+    "sprites": [
+      "res/spr/*.png"
+    ]
   },
-  "tags": ["joke", "offline", "content", "interface"],
+  "tags": [
+    "joke",
+    "offline",
+    "content",
+    "interface"
+  ],
   "links": {
     "source": "https://github.com/OmgRod/ColonAprilFools2021"
   },
