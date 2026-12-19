@@ -17,11 +17,9 @@ class $modify(MyMenuLayer, MenuLayer) {
         auto fields = m_fields.self();
 
         auto winSize = ccd->getWinSize();
-        
+
         if (Mod::get()->getSavedValue<bool>("typed-clubstep")) {
             FMODAudioEngine::sharedEngine()->pauseAllAudio();
-
-            auto winSize = ccd->getWinSize();
 
             auto blocker = CCLayerColor::create(
                 ccc4(0, 0, 0, 255),
@@ -33,7 +31,7 @@ class $modify(MyMenuLayer, MenuLayer) {
 
             auto text = fields->m_text;
 
-            text = TextArea::create("", "chatFont.fnt", 1.f, ccd->getWinSize().width, { 0.5f, 0.5f }, 1.f, false);
+            text = TextArea::create("", "chatFont.fnt", 1.f, ccd->getWinSize().width, { 0.5f, 0.5f }, 1.f, false, 0);
             text->setPosition({ winSize.width / 2, winSize.height / 2 });
             text->setZOrder(blocker->getZOrder() + 1);
             ol->addChild(text);
@@ -64,7 +62,9 @@ class $modify(MyMenuLayer, MenuLayer) {
             seq->addObject(CallFuncExt::create([]() {
                 Mod::get()->setSavedValue("typed-clubstep", false);
                 Mod::get()->setSavedValue("coin-unlocked", true);
-                Mod::get()->saveData();
+                if (auto res = Mod::get()->saveData(); res.isErr()) {
+                    log::warn("Failed to save data: {}", res.unwrapErr());
+                }
                 game::exit(true);
             }));
 
