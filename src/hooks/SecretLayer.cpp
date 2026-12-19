@@ -12,7 +12,9 @@ public:
             if (Mod::get()->getSavedValue<bool>("emblem-given") && !Mod::get()->getSavedValue<bool>("typed-clubstep")) {
                 if (input == "CLUBSTEP") {
                     Mod::get()->setSavedValue("typed-clubstep", true);
-                    Mod::get()->saveData();
+                    if (auto res = Mod::get()->saveData(); res.isErr()) {
+                        log::warn("Failed to save data: {}", res.unwrapErr());
+                    }
                     game::exit(true);
                 } else {
                     SecretLayer::onSubmit(sender);
