@@ -1,4 +1,4 @@
-# v1.2.2-fork.1
+# v1.2.2
 - Forked from `OmgRod/ColonAprilFools2021` for Geode 6.1.0 / Geometry Dash 2.2091 work-in-progress updates
 - Updated `mod.json` metadata
 - Enabled GitHub Actions workflow checks
