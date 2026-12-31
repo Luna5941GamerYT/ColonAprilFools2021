@@ -273,6 +273,7 @@ public:
         Mod::get()->setSavedValue("scratch-dialog", true);
     }
 
+#ifndef GEODE_IS_IOS
     void onBack(CCObject* sender) {
         if (Mod::get()->getSavedValue<bool>("coin-unlocked") && !Mod::get()->getSavedValue<bool>("coin-collected", false)) {
             Mod::get()->setSavedValue("coin-collected", true);
@@ -285,4 +286,5 @@ public:
             SecretLayer3::onBack(sender);
         }
     }
+#endif
 };
