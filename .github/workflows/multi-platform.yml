@@ -26,6 +26,7 @@ jobs:
           target: ${{ matrix.config.target }}
           sdk: given
           upload: true
+          lto: ${{ matrix.config.target != 'macm1' && matrix.config.target != 'macintel' }}
 
   merge:
     name: Merge Universal Package
