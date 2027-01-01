@@ -59,3 +59,4 @@ Here is a list of people who have helped port this mod to Geode in one way or an
 - OmgRod - Did most of the work here
 - Cosmella/Viper - Helped with custom dialog images
 - dankmeme - Made the scrolling background in credits
+It Partially Works, not for Windows/MacOS yet
